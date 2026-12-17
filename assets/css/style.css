@@ -421,7 +421,6 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 .project-detail { border-top: 0; padding-top: 2rem; }
 .project-heading h1 { font-size: clamp(1.5rem, 3vw, 2.75rem); line-height: 1.5; margin-top: 1rem; }
 .work-detail-page .project-heading { align-items: flex-end; }
-.work-detail-page .project-heading > .text-link { flex-shrink: 0; }
 .work-detail-page .project-heading h1 { font-size: clamp(1.25rem, 2.5vw, 2.25rem); text-wrap: balance; }
 .work-detail-page .project-heading h1 span { display: block; font-size: .75em; margin-top: .35em; }
 .work-detail-page .project-body { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
@@ -464,26 +463,20 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 
 /* Keep one navigation bar below both images and the YouTube player. */
 .media-gallery { --edge: clamp(.625rem, 2vw, 1.75rem); --target: clamp(44px, 4vw, 54px); }
-.media-gallery.carousel-ready { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+.media-gallery.carousel-ready { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
 .media-gallery.carousel-ready :is(.carousel-slides, .carousel-controls:not([hidden]), .carousel-slide:not([hidden])) { display: contents; }
 .media-gallery .carousel-slide > :is(img, iframe) { display: block; width: 100%; height: auto; min-height: 200px; aspect-ratio: 16 / 9; border: 0; background: #111; grid-area: 1 / 1 / 2 / -1; }
-.media-gallery .carousel-slide figcaption { grid-column: 1; grid-row: 3; padding: .625rem 1rem .625rem 0; min-height: 0; font-size: .75rem; text-wrap: pretty; }
+.media-gallery .carousel-slide figcaption { grid-column: 1; grid-row: 3; padding: .625rem 0; min-height: 0; font-size: .75rem; text-wrap: pretty; }
 .media-gallery figcaption a { text-decoration: underline; display: inline-block; }
-.media-choices { grid-area: 3 / 2; display: flex; align-items: center; justify-content: end; flex-wrap: wrap; gap: 0 1rem; }
 .media-gallery button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-width: 44px; min-height: 44px; padding: 0; font: inherit; font-size: .8125rem; color: var(--muted); background: none; border: none; cursor: pointer; }
-.media-choices button[aria-pressed="true"], .media-choices button:hover { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .45em; }
 .media-gallery button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.media-choices .media-video::before { content: ""; border-left: .5rem solid currentColor; border-block: .3125rem solid transparent; }
 .media-paging { grid-area: 2 / 1 / 3 / -1; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: .375rem var(--edge); background: #111; color: #fff; }
 .media-paging button { width: var(--target); height: var(--target); border-radius: 50%; color: inherit; }
 .media-paging button[data-next] { justify-self: end; }
 .media-paging button:hover { background: white; color: var(--ink); }
 .media-paging button:focus-visible { outline-color: white; box-shadow: 0 0 0 2px #111; }
 .media-paging .carousel-count { margin: 0; font-weight: 500; font-size: .8125rem; line-height: 1.4; white-space: nowrap; }
-.media-gallery.carousel-ready .carousel-slide:only-child figcaption { grid-column: 1 / -1; }
 @media (max-width: 42rem) {
-  .media-choices { grid-area: 3 / 1 / 4 / -1; justify-content: start; gap: 0 .875rem; }
-  .media-gallery .carousel-slide figcaption { grid-area: 4 / 1 / 5 / -1; padding: 0; }
   .media-paging .carousel-count { font-size: .75rem; }
   .media-paging button svg { width: 21px; }
 }

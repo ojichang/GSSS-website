@@ -7,31 +7,15 @@
     const counter = gallery.querySelector('.carousel-count');
     if (!slides.length || !controls || !counter) return;
 
-    const choices = controls.querySelector('.media-choices');
-    const buttons = [];
-    const labels = slides.map(slide => slide.querySelector('template')
-      ? (english ? 'Video' : '動画')
-      : (english ? 'Image' : '画像'));
     let current = -1;
     gallery.setAttribute('aria-roledescription', english ? 'carousel' : 'カルーセル');
     slides.forEach((slide, index) => {
-      let label = labels[index];
-      if (labels.indexOf(label) !== labels.lastIndexOf(label)) {
-        label += ' ' + (labels.slice(0, index + 1).filter(item => item === label).length);
-      }
+      const label = slide.querySelector('template')
+        ? (english ? 'Video' : '動画')
+        : (english ? 'Image' : '画像');
       slide.setAttribute('role', 'group');
       slide.setAttribute('aria-roledescription', english ? 'slide' : 'スライド');
       slide.setAttribute('aria-label', `${label} ${index + 1} / ${slides.length}`);
-      if (choices) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.textContent = label;
-        button.setAttribute('aria-controls', slide.parentElement.id);
-        if (slide.querySelector('template')) button.className = 'media-video';
-        button.addEventListener('click', () => show(index));
-        choices.append(button);
-        buttons.push(button);
-      }
     });
     const show = (index) => {
       const next = (index + slides.length) % slides.length;
@@ -40,7 +24,6 @@
       slides[current]?.querySelector('iframe')?.remove();
       current = next;
       slides.forEach((slide, position) => { slide.hidden = position !== current; });
-      buttons.forEach((button, position) => button.setAttribute('aria-pressed', String(position === current)));
       const slide = slides[current];
       const template = slide.querySelector('template');
       if (template) template.after(template.content.cloneNode(true));
@@ -53,7 +36,6 @@
       if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
       event.preventDefault();
       show(current + (event.key === 'ArrowLeft' ? -1 : 1));
-      if (choices?.contains(event.target)) buttons[current].focus();
     });
     // Handle horizontal gestures on images only. YouTube owns its player controls.
     for (const image of gallery.querySelectorAll('.carousel-slide > img')) {
