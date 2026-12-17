@@ -125,7 +125,11 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 .project-facts dt, .studio-facts dt { font-size: .75rem; color: var(--muted); }
 .project-facts dd, .studio-facts dd { margin-top: .5rem; font-size: .875rem; }
 .project-copy { max-width: 38rem; }
-.project-copy > p { font-size: 1.0625rem; }
+.project-copy > p { font-size: 1.0625rem; text-wrap: pretty; }
+.project-copy > p + p { margin-top: 1.25rem; }
+@media (max-width: 47.99rem) {
+  .project-copy > p { font-size: 1rem; }
+}
 .project-copy h3 { margin-top: 2rem; margin-bottom: .75rem; font-size: 1rem; }
 .project-copy h3 + p { color: var(--muted); font-size: .9375rem; }
 .project-copy .draft-context { margin-top: 2rem; }
