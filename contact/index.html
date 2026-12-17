@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GSSSへのお仕事のご相談・お問い合わせ。展示やイベント、新しいサービスの体験設計、試作、開発について、清水岳までお気軽にご相談ください。">
+  <title>CONTACT — GSSS / Gaku Shimizu Spatial Studio</title>
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261218-4">
+  <link rel="canonical" href="https://gs-spatial.studio/contact/">
+  <link rel="alternate" hreflang="ja" href="https://gs-spatial.studio/contact/">
+  <link rel="alternate" hreflang="en" href="https://gs-spatial.studio/en/contact/">
+  <script defer src="../assets/js/contact.js?v=20261218-4"></script>
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header wrap">
+    <a class="brand" href="../" aria-label="GSSS トップページ">GSSS<span>Gaku Shimizu<br>Spatial Studio</span></a>
+    <nav aria-label="メインナビゲーション"><a href="../">TOP</a><a href="../works/">WORKS</a><a href="../about/">ABOUT</a><a href="./" aria-current="page">CONTACT</a><a class="language-link" href="../en/contact/" hreflang="en" lang="en" aria-label="English">EN</a></nav>
+  </header>
+  <main id="main" class="wrap contact-main">
+    <div class="contact-intro">
+      <h1>CONTACT</h1>
+      <h2>お仕事のご相談・お問い合わせ</h2>
+      <p>展示やイベントでの体験づくり、新しいサービスの試作や開発など、アイデアの段階からご相談ください。</p>
+    </div>
+    <p class="form-fallback">フォームを読み込めませんでした。JavaScriptを有効にして、ページを再読み込みしてください。</p>
+    <form class="inquiry-form" method="post" aria-label="お問い合わせフォーム" hidden>
+      <p class="form-mode" hidden>入力内容を確認できます。メールは送信されません。</p>
+      <div class="form-pair">
+        <div class="form-field">
+          <label for="contact-name">お名前 <span>必須</span></label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100">
+        </div>
+        <div class="form-field">
+          <label for="contact-email">メールアドレス <span>必須</span></label>
+          <input id="contact-email" name="email" type="email" inputmode="email" spellcheck="false" autocapitalize="none" autocomplete="email" required maxlength="254">
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="contact-organization">会社・団体名 <span>任意</span></label>
+        <input id="contact-organization" name="organization" type="text" autocomplete="organization" maxlength="200">
+      </div>
+      <div class="form-field">
+        <label for="contact-message">ご相談内容 <span>必須</span></label>
+        <textarea id="contact-message" name="message" rows="5" required maxlength="5000" aria-describedby="message-hint"></textarea>
+        <p class="field-hint" id="message-hint">考えていることや実現したいことを、分かる範囲でお聞かせください。</p>
+      </div>
+      <input type="text" name="_gotcha" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="form-privacy">ご入力いただいた情報は、お問い合わせへの対応に使用します。</p>
+      <p class="form-privacy form-provider" hidden>送信内容は<a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspree</a>で受信・保存されます。</p>
+      <button class="form-submit" type="submit" disabled>送信する</button>
+      <p class="form-result" role="status" aria-live="polite" aria-atomic="true"></p>
+    </form>
+  </main>
+  <footer class="site-footer contact-page-footer">
+    <div class="wrap"><div class="footer-bottom"><span>© GSSS / Gaku Shimizu Spatial Studio</span><a href="#main">BACK TO TOP <span aria-hidden="true">↑</span></a></div></div>
+  </footer>
+</body>
+</html>
