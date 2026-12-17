@@ -52,8 +52,12 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 .keep-phrase { white-space: nowrap; }
 .hero-bottom .text-link { flex-shrink: 0; }
 .hero-sentence { display: block; text-wrap: balance; }
-:root[lang="ja"] .hero-bottom p { max-width: 42rem; }
-:root[lang="ja"] .hero-bottom .keep-phrase { display: inline-block; max-width: 100%; white-space: normal; }
+.hero-sentence + .hero-sentence { margin-top: .5em; }
+:root[lang="ja"] .hero-bottom p { max-width: 36rem; font-size: clamp(.875rem, 3.92vw, 1rem); }
+.hero-sentence .keep-phrase, .hero-idea { display: inline-block; max-width: 100%; white-space: normal; }
+@media (max-width: 22.49rem) {
+  .hero-idea { display: inline; }
+}
 :root[lang="en"] .hero-bottom p { max-width: 48rem; }
 #selected-works { padding-top: clamp(2rem, 4vw, 3rem); }
 .text-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 3rem; min-height: 2.75rem; font-size: .875rem; border-bottom: 1px solid var(--ink); }
