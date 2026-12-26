@@ -68,7 +68,7 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 .project-tag-employer { border-color: var(--ink); background: var(--ink); color: var(--paper); }
 .client-label { margin-inline-end: .35rem; color: var(--ink); }
 .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); margin-top: 2rem; }
-.services-grid article { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.services-grid article { padding-top: 1.25rem; }
 .services-grid h3 { margin-top: 1.5rem; font-size: clamp(1.125rem, 1.85vw, 1.375rem); line-height: 1.5; text-wrap: balance; }
 .services-grid h3:first-child { margin-top: 0; }
 .services-grid .eyebrow { font-size: clamp(.625rem, 1.05vw, .75rem); }
