@@ -51,7 +51,6 @@ nav a[aria-current="page"], nav a[aria-current="location"] { text-decoration: un
 .work-card { display: block; min-width: 0; }
 .work-cover { margin: 0; }
 .work-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #111; }
-.work-cover figcaption { margin-top: .5rem; color: var(--muted); font-size: .75rem; text-wrap: pretty; }
 .work-card-featured { grid-column: 1 / -1; }
 .work-card:hover { text-decoration: none; }
 .image-slot { display: flex; flex-direction: column; justify-content: space-between; min-height: 19rem; padding: clamp(1.25rem, 3vw, 3rem); aspect-ratio: 3 / 2; background: var(--wash); color: var(--ink); }
@@ -406,7 +405,7 @@ html[lang="ja"] #gaudi-chimneys .project-heading h1 { word-break: keep-all; over
 .media-gallery.carousel-ready { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; }
 .media-gallery.carousel-ready :is(.carousel-slides, .carousel-controls:not([hidden]), .carousel-slide:not([hidden])) { display: contents; }
 .media-gallery .carousel-slide > :is(img, iframe) { display: block; width: 100%; height: auto; min-height: 200px; aspect-ratio: 16 / 9; border: 0; background: #111; grid-area: 1 / 1 / 2 / -1; }
-.chimney-gallery .carousel-slide > img { background: #f9f9f5; }
+#gaudi-chimneys .work-cover img, .chimney-gallery .carousel-slide > img { background: #f9f9f5; }
 .media-gallery .carousel-slide figcaption { grid-column: 1; grid-row: 3; padding: .625rem 0; min-height: 0; font-size: .75rem; text-wrap: pretty; }
 .media-gallery figcaption a { text-decoration: underline; display: inline-block; }
 .media-gallery button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-width: 44px; min-height: 44px; padding: 0; font: inherit; font-size: .8125rem; color: var(--muted); background: none; border: none; cursor: pointer; }
